@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>La Brasa Urbana | El verdadero sabor a la parrilla</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#474836",
+                    "on-surface-variant": "#d0c5af",
+                    "tertiary-fixed": "#e4e4cc",
+                    "surface-container-high": "#2a2a2a",
+                    "on-secondary-fixed": "#3e0500",
+                    "on-tertiary-container": "#454634",
+                    "secondary": "#ffb4a5",
+                    "tertiary": "#cfd0b8",
+                    "background": "#131313",
+                    "primary-container": "#d4af37",
+                    "error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#802918",
+                    "surface-container-low": "#1c1b1b",
+                    "on-error": "#690005",
+                    "secondary-fixed": "#ffdad3",
+                    "on-primary": "#3c2f00",
+                    "on-primary-container": "#554300",
+                    "on-surface": "#e5e2e1",
+                    "surface-container-highest": "#353534",
+                    "on-primary-fixed-variant": "#574500",
+                    "surface-container-lowest": "#0e0e0e",
+                    "outline-variant": "#4d4635",
+                    "primary-fixed": "#ffe088",
+                    "inverse-primary": "#735c00",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary": "#303221",
+                    "surface": "#131313",
+                    "primary-fixed-dim": "#e9c349",
+                    "on-background": "#e5e2e1",
+                    "surface-bright": "#3a3939",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-variant": "#353534",
+                    "on-secondary-container": "#ff9a85",
+                    "tertiary-fixed-dim": "#c8c8b0",
+                    "surface-dim": "#131313",
+                    "outline": "#99907c",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary-fixed": "#1b1d0e",
+                    "secondary-fixed-dim": "#ffb4a5",
+                    "surface-container": "#201f1f",
+                    "error": "#ffb4ab",
+                    "on-primary-fixed": "#241a00",
+                    "secondary-container": "#802918",
+                    "primary": "#f2ca50",
+                    "tertiary-container": "#b4b49d",
+                    "surface-tint": "#e9c349",
+                    "on-secondary": "#611205"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "display-lg": ["Noto Serif", "serif"],
+                    "body-md": ["Be Vietnam Pro", "sans-serif"],
+                    "headline-md": ["Noto Serif", "serif"],
+                    "headline-sm": ["Noto Serif", "serif"],
+                    "body-lg": ["Be Vietnam Pro", "sans-serif"],
+                    "label-caps": ["Be Vietnam Pro", "sans-serif"]
+            },
+            "fontSize": {
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(42, 42, 42, 0.4);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(242, 202, 80, 0.1);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #f2ca50, #d0c5af);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #131313;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #f2ca50;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-lg border-b border-amber-900/20 shadow-2xl shadow-amber-900/10">
+<div class="flex justify-between items-center px-6 py-4 max-w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="restaurant">restaurant</span>
+<h1 class="text-xl font-display-lg text-primary tracking-widest uppercase">LA BRASA URBANA</h1>
+</div>
+<button class="bg-primary text-on-primary px-4 py-2 font-label-caps tracking-widest rounded-sm transition-transform duration-500 ease-out hover:scale-105">
+                RESERVAR
+            </button>
+</div>
+</header>
+<main class="pt-16">
+<!-- Section 1: Hero -->
+<section class="relative h-[795px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Plato de Carne" class="w-full h-full object-cover brightness-[0.4]" data-alt="carne a la parrilla jugosa con vegetales" src="https://cdn.phototourl.com/free/2026-04-28-5e736290-87a6-4b31-a424-099b2f4bff75.jpg"/>
+</div>
+<div class="relative z-10 text-center px-6 max-w-2xl">
+<p class="text-primary font-label-caps mb-4 tracking-[0.3em]">EST. 2024</p>
+<h2 class="text-display-lg font-display-lg mb-8 leading-tight text-on-surface">Carnes jugosas, ambiente único y <span class="text-gradient">experiencia premium</span></h2>
+<button class="bg-primary text-on-primary px-8 py-4 font-label-caps tracking-widest text-body-lg hover:bg-primary-container transition-all duration-300">
+                    RESERVA TU MESA
+                </button>
+</div>
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-primary opacity-50" data-icon="expand_more">expand_more</span>
+</div>
+</section>
+<!-- Section 2: Featured Dishes -->
+<section class="py-24 px-6 max-w-container-max mx-auto">
+<div class="mb-16 text-center">
+<h3 class="text-headline-md font-display-lg">Selección Destacada</h3>
+<p class="mt-4 text-on-surface-variant font-body-md max-w-md mx-auto">Nuestros cortes premium, donde la tradición se encuentra con el sabor auténtico.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Dish 1 -->
+<div class="group relative overflow-hidden rounded-lg aspect-[4/5]">
+<img alt="Arrillada Especial" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="arrillada de carne a la parrilla con vegetales" src="https://cdn.phototourl.com/free/2026-04-28-53f136d4-9f93-4331-9c3b-b7b3b1209a73.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 p-6 w-full">
+<span class="text-primary font-label-caps">PLATO PRINCIPAL</span>
+<h4 class="text-headline-sm font-display-lg text-on-surface mt-1">Parrillada Especial para 2</h4>
+<div class="flex justify-between items-center mt-2">
+<p class="text-body-md text-on-surface-variant italic">Cortes seleccionados con acompañamientos caseros</p>
+<span class="text-primary font-display-lg">$59.000</span>
+</div>
+</div>
+</div>
+<!-- Dish 2 -->
+<div class="group relative overflow-hidden rounded-lg aspect-[4/5]">
+<img alt="Ribeye a la Parrilla" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="ribeye jugoso a la parrilla" src="https://cdn.phototourl.com/free/2026-04-28-89615c91-23b2-49f0-8461-8545e82e7e0d.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 p-6 w-full">
+<span class="text-primary font-label-caps">ENTRADA</span>
+<h4 class="text-headline-sm font-display-lg text-on-surface mt-1">Ribeye Premium</h4>
+<div class="flex justify-between items-center mt-2">
+<p class="text-body-md text-on-surface-variant italic">Sabor intenso y jugosidad perfecta</p>
+<span class="text-primary font-display-lg">$45.000</span>
+</div>
+</div>
+</div>
+<!-- Dish 3 -->
+<div class="group relative overflow-hidden rounded-lg aspect-[4/5]">
+<img alt="Costillas BBQ" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="costillas ahumadas con salsa BBQ" src="https://cdn.phototourl.com/free/2026-04-28-aa48838e-51ef-4f98-9475-732aebf1e0f7.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 p-6 w-full">
+<span class="text-primary font-label-caps">PLATO PRINCIPAL</span>
+<h4 class="text-headline-sm font-display-lg text-on-surface mt-1">Costillas BBQ</h4>
+<div class="flex justify-between items-center mt-2">
+<p class="text-body-md text-on-surface-variant italic">Ahumadas lentamente con salsa casera</p>
+<span class="text-primary font-display-lg">$38.000</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: About/Ambiance -->
+<section class="bg-surface-container-low py-24 px-6">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="grid grid-cols-2 gap-4">
+<div class="pt-12">
+<img alt="Sala de Comedor" class="rounded-lg w-full h-64 object-cover" data-alt="restaurante con mesas y parrilla en el fondo" src="https://assets.turbologo.ru/blog/ru/2020/03/18162455/orig.jpg"/>
+</div>
+<div>
+<img alt="Bar y Parrilla" class="rounded-lg w-full h-80 object-cover" data-alt="barra con bebidas y parrilla humeante" src="https://cdn.phototourl.com/free/2026-04-28-7d5b83fa-1e79-44b5-9e75-f0a7630eee41.png"/>
+</div>
+</div>
+<div class="absolute -bottom-6 -right-6 glass-card p-8 hidden md:block">
+<p class="text-primary font-display-lg text-headline-md">Cocinados con Pasión</p>
+</div>
+</div>
+<div>
+<span class="text-primary font-label-caps tracking-[0.2em]">EL AMBIENTE</span>
+<h3 class="text-headline-md font-display-lg mt-4 mb-6 leading-tight">Un Ambiente de Calidez y Tradición</h3>
+<p class="text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                        La Brasa Urbana ofrece un refugio del ajetreo urbano. Aquí, cada aroma es intencional, cada llama danza con propósito, y cada textura—desde la madera pulida hasta el acero inoxidable—habla de un compromiso con el sabor auténtico.
+                    </p>
+<div class="flex gap-12">
+<div>
+<p class="text-primary font-display-lg text-headline-md">5</p>
+<p class="font-label-caps text-on-surface-variant">AÑOS DE EXPERIENCIA</p>
+</div>
+<div>
+<p class="text-primary font-display-lg text-headline-md">20</p>
+<p class="font-label-caps text-on-surface-variant">MESAS EXCLUSIVAS</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Menu Highlights -->
+<section class="py-24 px-6 max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h3 class="text-headline-md font-display-lg mb-2">Destacados del Menú</h3>
+<div class="w-24 h-0.5 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
+<!-- Menu Item -->
+<div class="flex justify-between items-end border-b border-outline-variant/30 pb-4">
+<div class="pr-4">
+<h5 class="text-body-lg font-headline-sm text-on-surface">Churrasco Argentino</h5>
+<p class="text-body-md text-on-surface-variant">Corte premium, chimichurri casero</p>
+</div>
+<span class="text-primary font-display-lg">$52.000</span>
+</div>
+<!-- Menu Item -->
+<div class="flex justify-between items-end border-b border-outline-variant/30 pb-4">
+<div class="pr-4">
+<h5 class="text-body-lg font-headline-sm text-on-surface">Picanha a la Brasa</h5>
+<p class="text-body-md text-on-surface-variant">Ahumada lentamente, salsa de mostaza</p>
+</div>
+<span class="text-primary font-display-lg">$48.000</span>
+</div>
+<!-- Menu Item -->
+<div class="flex justify-between items-end border-b border-outline-variant/30 pb-4">
+<div class="pr-4">
+<h5 class="text-body-lg font-headline-sm text-on-surface">T-Bone Especial</h5>
+<p class="text-body-md text-on-surface-variant">Para compartir, con papas al horno</p>
+</div>
+<span class="text-primary font-display-lg">$55.000</span>
+</div>
+<!-- Menu Item -->
+<div class="flex justify-between items-end border-b border-outline-variant/30 pb-4">
+<div class="pr-4">
+<h5 class="text-body-lg font-headline-sm text-on-surface">Postre de Chocolate</h5>
+<p class="text-body-md text-on-surface-variant">Con frutos rojos y helado</p>
+</div>
+<span class="text-primary font-display-lg">$15.000</span>
+</div>
+</div>
+<div class="mt-16 text-center">
+<button class="border border-primary text-primary px-10 py-3 font-label-caps hover:bg-primary/10 transition-colors">
+                    VER MENÚ COMPLETO
+                </button>
+</div>
+</section>
+<!-- Section 5: Reservations -->
+<section class="py-24 bg-[url('https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=1920&amp;q=80')] bg-fixed bg-cover relative">
+<div class="absolute inset-0 bg-background/90"></div>
+<div class="relative z-10 max-w-lg mx-auto px-6">
+<div class="text-center mb-12">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="calendar_month">calendar_month</span>
+<h3 class="text-headline-md font-display-lg mb-2">Reserva Tu Experiencia</h3>
+<p class="text-on-surface-variant">Las reservas se recomiendan con 48 horas de anticipación.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 gap-6">
+<div class="group">
+<label class="font-label-caps text-on-tertiary-container block mb-2">NOMBRE COMPLETO</label>
+<input class="w-full bg-surface-container border-0 border-b border-outline-variant focus:border-primary focus:ring-0 text-on-surface py-3 px-0 transition-colors bg-transparent" placeholder="Juan Pérez" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="group">
+<label class="font-label-caps text-on-tertiary-container block mb-2">INVITADOS</label>
+<select class="w-full bg-surface-container border-0 border-b border-outline-variant focus:border-primary focus:ring-0 text-on-surface py-3 px-0 transition-colors bg-transparent">
+<option>2 Invitados</option>
+<option>4 Invitados</option>
+<option>6 Invitados</option>
+</select>
+</div>
+<div class="group">
+<label class="font-label-caps text-on-tertiary-container block mb-2">FECHA</label>
+<input class="w-full bg-surface-container border-0 border-b border-outline-variant focus:border-primary focus:ring-0 text-on-surface py-3 px-0 transition-colors bg-transparent" type="date"/>
+</div>
+</div>
+<div class="group">
+<label class="font-label-caps text-on-tertiary-container block mb-2">SOLICITUDES ESPECIALES</label>
+<textarea class="w-full bg-surface-container border-0 border-b border-outline-variant focus:border-primary focus:ring-0 text-on-surface py-3 px-0 transition-colors bg-transparent" placeholder="Restricciones dietéticas o ocasiones especiales..." rows="3"></textarea>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 font-label-caps tracking-widest text-lg hover:shadow-xl hover:shadow-primary/20 transition-all" type="submit">
+                        CONFIRMAR RESERVACIÓN
+                    </button>
+</form>
+</div>
+</section>
+<!-- Section 6: Location -->
+<section class="py-24 px-6 max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="md:col-span-1 flex flex-col justify-center">
+<h3 class="text-headline-md font-display-lg mb-8">Visítanos</h3>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<div>
+<p class="font-bold text-on-surface">Centro de Pereira</p>
+<p class="text-on-surface-variant">Pereira, Risaralda, Colombia</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+<div>
+<p class="font-bold text-on-surface">Servicio de Cena</p>
+<p class="text-on-surface-variant">Jue - Dom: 18:00 — 23:00</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+<div>
+<p class="font-bold text-on-surface">+57 310 123 4567</p>
+<p class="text-on-surface-variant text-sm">info@labrasaurbana.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-2 rounded-lg overflow-hidden h-96 relative shadow-inner">
+<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3975.790190739025!2d-75.73439499999999!3d4.806050000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNMKwNDgnMjEuOCJOIDc1wrA0NCcwMy44Ilc!5e0!3m2!1ses-419!2sco!4v1777348689793!5m2!1ses-419!2sco" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer from JSON -->
+<footer class="bg-neutral-950 w-full py-12 px-8 border-t border-stone-800">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="text-lg font-display-lg text-primary uppercase">LA BRASA URBANA</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-amber-400 underline-offset-4 hover:underline transition-opacity" href="#">Menú</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-amber-400 underline-offset-4 hover:underline transition-opacity" href="#">Galería</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-amber-400 underline-offset-4 hover:underline transition-opacity" href="#">Reservaciones</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-amber-400 underline-offset-4 hover:underline transition-opacity" href="#">Contacto</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-amber-400 underline-offset-4 hover:underline transition-opacity" href="#">Privacidad</a>
+</div>
+<div class="font-serif text-sm tracking-wide text-stone-500 opacity-80">
+                © 2024 LA BRASA URBANA. EXCELENCIA EN CADA CORTE.
+            </div>
+</div>
+</footer>
+</body></html>
